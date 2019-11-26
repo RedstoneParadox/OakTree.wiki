@@ -1,0 +1,1 @@
+Welcome to the wiki for Oak Tree, a GUI Toolkit for Modded Minecraft. At this time, the wiki does not hold any documentation, please check the javadoc under the `redstoneparadox.oaktree.client.gui` package and the various examples in `redstoneparadox.oaktree.test.Tests`.
