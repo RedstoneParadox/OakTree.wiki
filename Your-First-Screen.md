@@ -44,7 +44,7 @@ root.setSize(100, 130);
 root.setName("base");
 ```
 
-`setAnchor(Anchor.CENTER)` will align the root over the center of the screen, `setSize(100, 30)` will set the size of the panel to 160x160 pixels, and `setName("base")` will set the name of the panel to `base`. A `Control`'s name is used by `Theme`s to apply a `Painter`; more on that in a later tutorial.
+`setAnchor(Anchor.CENTER)` will align the root over the center of the screen, `setSize(100, 30)` will set the size of the panel to 100x130 pixels, and `setName("base")` will set the name of the panel to `base`. A `Control`'s name is used by `Theme`s to apply a `Painter`; more on that in a later tutorial.
 
 # Adding Some Text
 
