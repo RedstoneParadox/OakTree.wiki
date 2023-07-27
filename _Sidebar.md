@@ -1,5 +1,5 @@
 ## Tutorials
-* [Overview](https://github.com/RedstoneParadox/OakTree/wiki/Your-First-Screen)
+* [Your First Screen](https://github.com/RedstoneParadox/OakTree/wiki/Your-First-Screen)
 
 ## Reference
 * [Overview](https://github.com/RedstoneParadox/OakTree/wiki/Overview)
