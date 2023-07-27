@@ -8,7 +8,7 @@ Oak Tree guis are composed of trees of elements called `Control`s. On its own, `
 
 ## The Screen Class
 
-To start, you will need to make a class extending `Screen` which initializes a `RootPanelControl`:
+To start, you will need to make a class extending `Screen` which initializes a `RootPanelControl`, calls `root.render()` to draw the root, and then calls `root.close()` so that the root and all its children will clean up when your screen closes.
 
 ```java
 public class MyScreen extends Screen {
@@ -36,9 +36,7 @@ public class MyScreen extends Screen {
 	}
 ```
 
-## Setting up the `RootPanelControl`
-
-If you were to open the screen right now, you would see a tiny pixel in the top left, which is the `RootPanelControl`. In the class constructor, add the following code.
+If you were to open the screen right now, you would see a tiny pixel in the top left, which is the root. We obviously don't want our entire GUI to be a single pixel, so in the class constructor, add the following code.
 
 ```java
 root.setAnchor(Anchor.CENTER);
