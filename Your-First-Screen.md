@@ -40,7 +40,7 @@ If you were to open the screen right now, you would see a tiny pixel in the top 
 
 ```java
 root.setAnchor(Anchor.CENTER);
-root.setSize(160, 160);
+root.setSize(100, 130);
 root.setName("base");
 ```
 
