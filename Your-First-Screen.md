@@ -36,7 +36,7 @@ public class MyScreen extends Screen {
 	}
 ```
 
-If you were to open the screen right now, you would see a tiny pixel in the top left, which is the root. We obviously don't want our entire GUI to be a single pixel, so in the class constructor, add the following code.
+If you were to open the screen right now, you would get an empty screen; the root is there, it just isn't visible at the moment. In the class constructor, you will need to add the following code so that the root actually renders.
 
 ```java
 root.setAnchor(Anchor.CENTER);
