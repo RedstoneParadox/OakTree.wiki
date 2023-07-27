@@ -1,3 +1,5 @@
+THIS PAGE IS OUTDATED!
+
 The below table is a reference for control ids and style ids for use when creating themes.
 
 +----------------------+--------------+----------+--------------------------------------------------------------------------+
