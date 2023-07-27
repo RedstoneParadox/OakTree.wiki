@@ -1,8 +1,14 @@
 **THIS PAGE IS WIP!**
 
-# The Screen Class
+This tutorial will walk you through making your first screen with Oak Tree.
 
+# Creating Screens with `Control`s
 
+Oak Tree guis are composed of trees of elements called `Control`s. On its own, `Control` has limited functionality but a variety of subclasses are available. `PanelControl`, for example, is a class that can have child `Control`s; it also has a few subclasses of its own, such as `RootPanelControl`, which forms the root (pun intended) of any `Control` tree.
+
+## The Screen Class
+
+To start, you will need to make a class extending `Screen` which initializes a `RootPanelControl`:
 
 ```java
 public class MyScreen extends Screen {
